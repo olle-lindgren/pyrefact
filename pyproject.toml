@@ -23,7 +23,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["ruff==0.12.9"]
+dev = ["ruff==0.14.6"]
 
 [project.urls]
 repository="https://github.com/OlleLindgren/pyrefact"
